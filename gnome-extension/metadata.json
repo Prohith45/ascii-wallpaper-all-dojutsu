@@ -1,0 +1,8 @@
+{
+  "uuid": "dojutsu-wallpaper@prohith45",
+  "name": "All Dojutsu Wallpaper",
+  "description": "Places the ASCII eye behind desktop windows and relays global pointer and click events locally.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "url": "https://github.com/Prohith45/ascii-wallpaper-all-dojutsu",
+  "version": 1
+}
